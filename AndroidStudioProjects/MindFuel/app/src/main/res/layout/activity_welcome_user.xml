@@ -1,0 +1,51 @@
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="20dp"
+    android:background="#F9F9F9">
+
+    <TextView
+        android:id="@+id/welcomeText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Hello, Student!"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:textColor="#2E3A59"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="50dp"/>
+
+    <TextView
+        android:id="@+id/motivationText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Welcome to your productivity journey! You can now organize yourself and boost your potential."
+        android:textSize="18sp"
+        android:layout_below="@id/welcomeText"
+        android:layout_marginTop="20dp"
+        android:layout_centerHorizontal="true"
+        android:padding="15dp"
+        android:textAlignment="center"/>
+
+    <TextView
+        android:id="@+id/readyText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Are you ready to start your journey and unlock your full potential?"
+        android:textSize="18sp"
+        android:layout_below="@id/motivationText"
+        android:layout_marginTop="50dp"
+        android:layout_centerHorizontal="true"
+        android:textAlignment="center"
+        android:textColor="#2E3A59"/>
+
+    <Button
+        android:id="@+id/btnStart"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Let's Go 🚀"
+        android:backgroundTint="#2E3A59"
+        android:textColor="#FFF"
+        android:layout_below="@id/readyText"
+        android:layout_marginTop="20dp"/>
+</RelativeLayout>
