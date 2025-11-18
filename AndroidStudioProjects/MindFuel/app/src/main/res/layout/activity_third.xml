@@ -1,66 +1,95 @@
-<?xml version="1.0" encoding="utf-8"?>
 <ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
-    xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="#F9F9F9"
-    tools:context=".ThirdActivity">
+    android:padding="24dp"
+    android:background="#F7F9FB">
 
     <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:orientation="vertical"
-        android:padding="20dp">
+        android:orientation="vertical">
 
         <TextView
-            android:id="@+id/infoTitle"
+            android:id="@+id/titleExtended"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="Your Study Profile"
-            android:textSize="24sp"
+            android:text="Complete Your Profile"
+            android:textSize="26sp"
             android:textStyle="bold"
             android:textColor="#2E3A59"
-            android:layout_gravity="center"
-            android:layout_marginBottom="15dp"/>
+            android:layout_marginBottom="25dp"
+            android:layout_gravity="center"/>
 
         <ProgressBar
             android:id="@+id/progressBar"
-            style="?android:attr/progressBarStyleHorizontal"
             android:layout_width="match_parent"
-            android:layout_height="10dp"
-            android:progress="0"
-            android:max="100"
-            android:progressTint="#2E3A59"
-            android:layout_marginBottom="25dp"/>
+            android:layout_height="8dp"
+            android:layout_marginBottom="25dp"
+            style="?android:attr/progressBarStyleHorizontal"
+            android:progressDrawable="@android:drawable/progress_horizontal"
+            android:indeterminate="false"/>
 
         <EditText
             android:id="@+id/inputName"
             android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:hint="Full Name"
+            android:layout_height="55dp"
+            android:hint="Your Full Name"
+            android:background="@drawable/input_background"
+            android:padding="15dp"
+            android:textSize="16sp"
+            android:layout_marginBottom="15dp" />
+
+        <EditText
+            android:id="@+id/inputUsername"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:hint="Username"
+            android:background="@drawable/input_background"
+            android:padding="15dp"
+            android:textSize="16sp"
             android:layout_marginBottom="15dp"/>
 
         <EditText
-            android:id="@+id/inputLevel"
+            android:id="@+id/inputStudyLevel"
             android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:hint="Study Level (e.g., High School, College)"
+            android:layout_height="55dp"
+            android:hint="Study Level"
+            android:background="@drawable/input_background"
+            android:padding="15dp"
+            android:textSize="16sp"
             android:layout_marginBottom="15dp"/>
 
         <EditText
             android:id="@+id/inputHours"
             android:layout_width="match_parent"
-            android:layout_height="wrap_content"
+            android:layout_height="55dp"
             android:hint="Hours of Study per Day"
             android:inputType="number"
+            android:background="@drawable/input_background"
+            android:padding="15dp"
+            android:textSize="16sp"
+            android:layout_marginBottom="15dp"/>
+
+        <EditText
+            android:id="@+id/inputSubjects"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:hint="Number of Subjects"
+            android:inputType="number"
+            android:background="@drawable/input_background"
+            android:padding="15dp"
+            android:textSize="16sp"
             android:layout_marginBottom="25dp"/>
 
         <Button
-            android:id="@+id/btnSubmit"
+            android:id="@+id/btnSave"
             android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:text="Save Profile"
+            android:layout_height="55dp"
+            android:text="Save and Continue"
+            android:textSize="18sp"
             android:backgroundTint="#2E3A59"
-            android:textColor="#FFF"/>
+            android:textColor="#FFFFFF" />
+
     </LinearLayout>
+
 </ScrollView>

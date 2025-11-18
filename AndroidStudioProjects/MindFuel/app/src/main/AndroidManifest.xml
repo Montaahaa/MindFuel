@@ -22,8 +22,9 @@
         </activity>
         <activity android:name=".SecondActivity" />
         <activity android:name=".ThirdActivity" />
-        <activity android:name=".ExtendedInfoActivity" />
         <activity android:name=".WelcomeUserActivity" />
+        <activity android:name=".SubjectEntryActivity" />
+        <activity android:name=".UserSummaryActivity" />
     </application>
 
 </manifest>

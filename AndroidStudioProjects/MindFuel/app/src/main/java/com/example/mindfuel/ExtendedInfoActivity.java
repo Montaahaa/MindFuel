@@ -1,4 +1,4 @@
-package com.example.mindfuel;
+/*package com.example.mindfuel;
 
 import android.app.Activity;
 import android.content.Intent;
@@ -68,4 +68,4 @@ public class ExtendedInfoActivity extends Activity {
             }
         });
     }
-}
+}*/
